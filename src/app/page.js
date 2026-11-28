@@ -52,12 +52,18 @@ export default function Home() {
 
           <p className="role">Software engineering · Data science</p>
 
-          <nav className="social-links" aria-label="Social links">
-            <a href="https://github.com/kishorkarthik" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a href="https://x.com/kishorkarthik" target="_blank" rel="noreferrer">X ↗</a>
-            <a href="mailto:hello@example.com">Email ↗</a>
-            <a href="/bookshelf/">Bookshelf ↗</a>
-          </nav>
+          <div className="social-links">
+            <a href="https://github.com/kishorkarthik" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+            <a href="https://instagram.com/kish_orkarthik" target="_blank" rel="noreferrer">
+              Instagram
+            </a>
+            <a href="https://x.com/kish_orkarthik" target="_blank" rel="noreferrer">
+              X
+            </a>
+            <a href="mailto:kishorkarthikr@gmail.com">Email</a>
+          </div>
         </header>
 
         <section>
