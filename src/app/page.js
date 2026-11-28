@@ -1,69 +1,110 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+
+const posts = [
+  {
+    date: "Nov 2026",
+    title: "Building with software",
+    description: "Notes on learning, building, and figuring things out.",
+  },
+  {
+    date: "Oct 2026",
+    title: "Working with local AI",
+    description: "Exploring a more personal and practical AI workflow.",
+  },
+];
+
+const projects = [
+  {
+    name: "TimeWatcher",
+    description: "A simple CLI to track active work hours.",
+    stack: "Python · CLI",
+  },
+  {
+    name: "Outpost",
+    description: "A safe, practical Downloads organizer for Windows.",
+    stack: "Python · CLI",
+  },
+  {
+    name: "IITM Open Notes",
+    description: "Open notes and resources for IIT Madras coursework.",
+    stack: "Education · Documentation",
+  },
+];
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.js</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <div className="migration-bar" role="status">
+        This site is currently under migration. Some content may be incomplete.
+      </div>
+
+    <main id="top">
+      <header>
+        <h1>
+          Hi, I'm Kishor Karthik. I'm a student at IIT Madras interested in
+          software engineering, data science, and building useful things. I
+          enjoy learning how things work, exploring ideas, and turning
+          problems into software.
+        </h1>
+
+        <p className="role">Software engineering · Data science</p>
+
+        <nav className="social-links" aria-label="Social links">
+          <a href="https://github.com/kishorkarthik" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://x.com/kishorkarthik" target="_blank" rel="noreferrer">X ↗</a>
+          <a href="mailto:hello@example.com">Email ↗</a>
+          <a href="/bookshelf/">Bookshelf ↗</a>
+        </nav>
+      </header>
+
+      <section>
+        <h2>Journey</h2>
+        <div className="journey-item">
+          <span className="post-date">2024 — Present</span>
+          <div>
+            <div className="post-title">BS in Data Science and Applications</div>
+            <p className="post-description">Indian Institute of Technology Madras</p>
+            <p className="post-description">
+              Studying mathematics, statistics, and computing while developing
+              a foundation in computer science through coursework and
+              independent projects.
+            </p>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section>
+        <h2>Posts</h2>
+        {posts.map((post) => (
+          <article className="post" key={post.title}>
+            <span className="post-date">{post.date}</span>
+            <div>
+              <div className="post-title">{post.title}</div>
+              <p className="post-description">{post.description}</p>
+            </div>
+          </article>
+        ))}
+        <a className="section-link" href="/posts/">All posts ↗</a>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div className="project-grid">
+          {projects.map((project) => (
+            <article className="project-card" key={project.name}>
+              <h3>{project.name}</h3>
+              <p>{project.description}</p>
+              <span>{project.stack}</span>
+            </article>
+          ))}
         </div>
-      </main>
-    </div>
+        <a className="section-link" href="/projects/">All projects ↗</a>
+      </section>
+
+      <footer>
+        <span>© 2026 Kishor Karthik</span>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+</>
   );
 }
