@@ -74,10 +74,10 @@ p {
 h1 {
   margin-bottom: 0;
   color: var(--bright);
-  font-size: 18px;
-  font-weight: 400;
+  font-size: 17px;
+  font-weight: 500;
   line-height: 1.6;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.025 em;
 }
 
 h2 {
@@ -91,7 +91,7 @@ h2 {
 
 h3 {
   color: var(--bright);
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 500;
   line-height: 1.4;
 }
@@ -232,11 +232,11 @@ footer {
   }
 
   h1 {
-    font-size: 19px;
+    font-size: 17px;
   }
 
   h2 {
-    font-size: 22px;
+    font-size: 20px;
   }
 
   section {

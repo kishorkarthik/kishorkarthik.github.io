@@ -54,7 +54,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="about-link"
             >
-              kishorkarthik/README.md
+            README.md
             </a>{" "}
             for more about my open-source work. I experiment with agentic workflows
             and keep the reusable bits in{" "}
