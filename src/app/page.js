@@ -44,13 +44,27 @@ export default function Home() {
       <main id="top">
         <header>
           <h1>
-            Hi, I'm Kishor Karthik. I'm a student at IIT Madras interested in
-            software engineering, data science, and building useful things. I
-            enjoy learning how things work, exploring ideas, and turning
-            problems into software.
+            Hi, I'm Kishor Karthik. I'm doing my BS in Data Science and Applications
+            at IIT Madras. Outside coursework, I build what excites me and release
+            it all as open source. I experiment with agentic workflows and keep the
+            reusable bits in{" "}
+            <a
+              href="https://github.com/kishorkarthik/agent-scripts"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-link"
+            >
+              agent-scripts
+            </a>
+            .
+            I write about what I learn and build. I keep a list of books I think are
+            worth reading.
+            <br />
+            <br />
+            Born in Kerala, raised in Tamil Nadu. Grew up with two native languages.
+            I do miss Kerala's rainy days, peaceful evenings, and watching aeroplanes 
+            fly overhead as they approach for landing or climb after takeoff.
           </h1>
-
-          <p className="role">Software engineering · Data science</p>
 
           <div className="social-links">
             <a href="https://github.com/kishorkarthik" target="_blank" rel="noreferrer">
