@@ -43,11 +43,21 @@ export default function Home() {
 
       <main id="top">
         <header>
+
           <h1>
             Hi, I'm Kishor Karthik. I'm doing my BS in Data Science and Applications
             at IIT Madras. Outside my coursework, I build what excites me and release
-            it all as open source. I experiment with agentic workflows and keep the
-            reusable bits in{" "}
+            it all as open source. See{" "}
+            <a
+              href="https://github.com/kishorkarthik/kishorkarthik#readme"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-link"
+            >
+              kishorkarthik/README.md
+            </a>{" "}
+            for more about my open-source work. I experiment with agentic workflows
+            and keep the reusable bits in{" "}
             <a
               href="https://github.com/kishorkarthik/agent-scripts"
               target="_blank"
@@ -56,9 +66,12 @@ export default function Home() {
             >
               agent-scripts
             </a>
-            .
-            I write regularly about what I'm learning and building and I keep a list of{" "}
-            <Link href="/bookshelf" className="about-link">books</Link> I think are worth reading.
+            . I write regularly about what I'm learning and building and keep a list
+            of{" "}
+            <Link href="/bookshelf" className="about-link">
+              books
+            </Link>{" "}
+            that I think are worth reading.
             <br />
             <br />
             Born in Keralam, raised in Tamil Nadu. Grew up with two native languages.
@@ -69,6 +82,11 @@ export default function Home() {
           <div className="social-links">
             <a href="https://github.com/kishorkarthik" target="_blank" rel="noreferrer">
               GitHub
+            </a>
+            <a
+              href="https://in.linkedin.com/in/kishor-karthik-ramalingam" target="_blank" rel="noopener noreferrer"
+            >
+              LinkedIn
             </a>
             <a href="https://instagram.com/kish_orkarthik" target="_blank" rel="noreferrer">
               Instagram
