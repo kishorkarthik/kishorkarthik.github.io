@@ -145,14 +145,14 @@ p {
 .post-date {
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 400;
   line-height: 1.7;
 }
 
 .post-title {
   color: var(--bright);
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 500;
   line-height: 1.5;
 }
