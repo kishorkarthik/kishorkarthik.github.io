@@ -60,8 +60,17 @@ export default async function PostPage({ params }) {
         />
 
         <footer>
-          <span>© 2026 Kishor Karthik</span>
-          <Link href="/posts/">All posts</Link>
+          <span>
+            © 2026 Kishor Karthik ·{" "}
+            <a
+              href="https://github.com/kishorkarthik/kishorkarthik.github.io/blob/main/LICENSE"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              MIT License
+            </a>
+          </span>
+          <a href="#top">Back to top ↑</a>
         </footer>
       </main>
     </>

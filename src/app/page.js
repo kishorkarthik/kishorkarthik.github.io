@@ -54,7 +54,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="about-link"
             >
-            README.md
+              README.md
             </a>{" "}
             for more about my open-source work. I experiment with agentic workflows
             and keep the reusable bits in{" "}
@@ -164,7 +164,16 @@ export default function Home() {
         </section>
 
         <footer>
-          <span>© 2026 Kishor Karthik</span>
+          <span>
+            © 2026 Kishor Karthik ·{" "}
+            <a
+              href="https://github.com/kishorkarthik/kishorkarthik.github.io/blob/main/LICENSE"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              MIT License
+            </a>
+          </span>
           <a href="#top">Back to top ↑</a>
         </footer>
       </main>
