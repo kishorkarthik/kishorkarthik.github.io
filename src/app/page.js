@@ -5,17 +5,17 @@ import { getAllPosts } from "@/lib/post";
 const projects = [
   {
     name: "TimeWatcher",
-    description: "A simple CLI to track active work hours.",
+    description: "Keep your hands on the keyboard—log your active work hours via the CLI.",
     stack: "Python · CLI",
   },
   {
-    name: "Outpost",
-    description: "A safe, practical Downloads organizer for Windows.",
-    stack: "Python · CLI",
+    name: "MudRox",
+    description: "A long-term passion project to build the most satisfying buggy to drive.",
+    stack: "Unity · C#",
   },
   {
     name: "IITM Open Notes",
-    description: "Open notes and resources for IIT Madras coursework.",
+    description: "Open-source study notes for the IIT Madras BS in Data Science and Applications.",
     stack: "Education · Documentation",
   },
 ];
