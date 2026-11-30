@@ -101,13 +101,20 @@ export default function Home() {
         <section>
           <h2>Journey</h2>
           <div className="journey-item">
-            <span className="post-date">2024 — Present</span>
+            <span className="post-date">2025 — Present</span>
             <div>
               <div className="post-title">
                 BS in Data Science and Applications
               </div>
               <p className="post-description">
-                Indian Institute of Technology Madras
+                {" "}
+                <a
+                  href="https://www.iitm.ac.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Indian Institute of Technology Madras
+                </a>
               </p>
               <p className="post-description">
                 Studying mathematics, statistics, and computing while developing
