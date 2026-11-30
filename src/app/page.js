@@ -7,16 +7,19 @@ const projects = [
     name: "TimeWatcher",
     description: "Keep your hands on the keyboard—log your active work hours via the CLI.",
     stack: "Python · CLI",
+    href: "https://github.com/kishorkarthik/timewatcher"
   },
   {
     name: "MudRox",
     description: "A long-term passion project to build the most satisfying buggy to drive.",
     stack: "Unity · C#",
+    href: "https://mudrox.vercel.app/"
   },
   {
     name: "IITM Open Notes",
     description: "Open-source study notes for the IIT Madras BS in Data Science and Applications.",
     stack: "Education · Documentation",
+    href: "https://iitm-ds-open-notes.vercel.app/"
   },
 ];
 
@@ -49,7 +52,7 @@ export default function Home() {
             at IIT Madras. Outside my coursework, I build what excites me and release
             it all as open source. See{" "}
             <a
-              href="https://github.com/kishorkarthik/kishorkarthik#readme"
+              href="https://github.com/kishorkarthik/"
               target="_blank"
               rel="noopener noreferrer"
               className="about-link"
@@ -158,11 +161,15 @@ export default function Home() {
           <h2>Projects</h2>
           <div className="project-grid">
             {projects.map((project) => (
-              <article className="project-card" key={project.name}>
+              <Link
+                className="project-card"
+                href={project.href}
+                key={project.name}
+              >
                 <h3>{project.name}</h3>
                 <p>{project.description}</p>
                 <span>{project.stack}</span>
-              </article>
+              </Link>
             ))}
           </div>
           <Link className="section-link" href="/projects/">
