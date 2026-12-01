@@ -18,6 +18,11 @@
   --font-mono: "JetBrains Mono", monospace;
 }
 
+::selection {
+  background: var(--accent);
+  color: #ffffff;
+}
+
 * {
   box-sizing: border-box;
 }

@@ -24,7 +24,7 @@ const principles = [
 ];
 
 export const metadata = {
-  title: "Playbook — Kishor Karthik",
+  title: "Playbook",
   description:
     "A collection of engineering principles that shape how I approach building things.",
 };
