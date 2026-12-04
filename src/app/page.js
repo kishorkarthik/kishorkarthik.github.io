@@ -4,6 +4,12 @@ import { getAllPosts } from "@/lib/post";
 
 const projects = [
   {
+    name: "nex",
+    description: "Fast, local-first ranked search and link indexing built on Python stdlib + SQLite FTS5.",
+    stack: "Python · SQLite · CLI",
+    href: "https://github.com/kishorkarthik/nex"
+  },
+  {
     name: "TimeWatcher",
     description: "Keep your hands on the keyboard—log your active work hours via the CLI.",
     stack: "Python · CLI",
