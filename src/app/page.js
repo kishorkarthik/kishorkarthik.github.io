@@ -47,7 +47,7 @@ export default function Home() {
   return (
     <>
       <div className="migration-bar" role="status">
-        This site is currently under migration. Some content may be incomplete.
+        Daily Drivers - Codex and Gemma4:E4B with ChatGPT / Gemini. 
       </div>
 
       <main id="top">
