@@ -432,3 +432,16 @@ a:focus-visible {
 .about-link:hover {
   opacity: 0.7;
 }
+
+@media (max-width: 600px) {
+  footer {
+    flex-wrap: wrap;
+  }
+
+  .footer-playbook {
+    flex-basis: 100%;
+    text-align: left;
+    padding-bottom: 15px;
+  }
+}
+

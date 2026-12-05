@@ -184,8 +184,12 @@ export default function Home() {
         </section>
 
         <footer>
+          <a className="footer-playbook" href="/playbook">
+            Playbook
+          </a>
+          
           <span>
-            © 2026 Kishor Karthik ·{" "}
+            © 2026 kishorkarthik ·{" "}
             <a
               href="https://github.com/kishorkarthik/kishorkarthik.github.io/blob/main/LICENSE"
               target="_blank"
@@ -194,8 +198,10 @@ export default function Home() {
               MIT License
             </a>
           </span>
+
           <a href="#top">Back to top ↑</a>
         </footer>
+
       </main>
     </>
   );
