@@ -46,10 +46,12 @@ export default function Home() {
 
   return (
     <>
+    {/*
       <div className="migration-bar" role="status">
         This site is currently under migration. Some content may be incomplete.
       </div>
-
+      */}
+    
       <main id="top">
         <header>
 
