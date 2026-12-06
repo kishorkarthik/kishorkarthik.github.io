@@ -18,9 +18,9 @@ export default function Subscribe() {
 
   return (
     <section id="Subscribe">
-      <p className="page-description" style={{textAlign: "center"}}>
+      {/*<p className="page-description" style={{textAlign: "center"}}>
        New posts straight to your inbox. 
-      </p>
+      </p>*/}
     </section>
   );
 }
