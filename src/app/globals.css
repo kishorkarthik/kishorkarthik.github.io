@@ -435,14 +435,9 @@ a:focus-visible {
 }
 
 @media (max-width: 600px) {
-  footer {
-    flex-wrap: wrap;
-  }
 
   .footer-playbook {
-    flex-basis: 100%;
-    text-align: left;
-    padding-bottom: 15px;
+    display: none;
   }
 }
 
