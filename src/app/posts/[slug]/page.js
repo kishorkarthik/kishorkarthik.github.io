@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug } from "@/lib/post";
+import Subscribe from "@/components/subscribe";
 
 export function generateStaticParams() {
   return getAllPosts().map((post) => ({
@@ -55,6 +56,8 @@ export default async function PostPage({ params }) {
           className="article-content"
           dangerouslySetInnerHTML={{ __html: post.contentHtml }}
         />
+
+        <Subscribe />
 
         <footer>
           <a className="footer-playbook" href="/playbook">

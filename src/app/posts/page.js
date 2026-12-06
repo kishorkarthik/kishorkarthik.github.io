@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import { getAllPosts } from "@/lib/post";
+import Subscribe from "@/components/subscribe";
 
 function formatDate(date) {
   const value = String(date);
@@ -58,6 +59,8 @@ export default function PostsPage() {
             ))}
           </div>
         </section>
+
+        <Subscribe />
 
         <footer>
           <a className="footer-playbook" href="/playbook">
