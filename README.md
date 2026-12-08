@@ -43,3 +43,15 @@ After updating, commit the changed submodule reference in this repository.
 ## Deployment
 
 The site is deployed to GitHub Pages through GitHub Actions. The workflow builds the application and publishes the static output from `out/`.
+
+### WebMCP
+
+This website exposes read-only tools through the [WebMCP API](https://developer.chrome.com/blog/webmcp-epp):
+
+- `get_bookshelf` — retrieves the recommended books.
+- `search_posts` — searches posts by title, description, tags, and content.
+- `get_post` — retrieves an individual post by slug.
+
+Post data is generated from the Markdown files in `content/posts` during the build process and published as static JSON.
+
+WebMCP enables compatible browser-based AI agents to discover and interact with these tools.
