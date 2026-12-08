@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "generate:posts": "node src/scripts/generate-posts.mjs",
+    "build": "npm run generate:posts && next build",
     "start": "next start",
     "lint": "eslint"
   },
