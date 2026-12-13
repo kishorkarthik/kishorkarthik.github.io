@@ -441,3 +441,76 @@ a:focus-visible {
   }
 }
 
+.subscribe-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.subscribe-input {
+  flex: 1 1 260px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--foreground);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.4;
+  transition: border-color 160ms ease;
+}
+
+.subscribe-input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.subscribe-input:focus {
+  outline: none;
+  border-color: var(--border-hover);
+}
+
+.subscribe-submit {
+  flex: 0 0 auto;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 160ms ease;
+}
+
+.subscribe-submit:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.subscribe-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.subscribe-status {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.subscribe-status a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 520px) {
+  .subscribe-input,
+  .subscribe-submit {
+    width: 100%;
+    flex-basis: 100%;
+  }
+}

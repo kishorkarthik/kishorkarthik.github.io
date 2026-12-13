@@ -1,26 +1,48 @@
 "use client";
 
-import { useEffect } from "react";
+import { useState } from "react";
 
 export default function Subscribe() {
-  useEffect(() => {
-    const script = document.createElement("script");
-    script.async = true;
-    script.dataset.uid = "2012eb92cd";
-    script.src =
-      "https://kishorkarthik.kit.com/2012eb92cd/index.js";
+  const [email, setEmail] = useState("");
+  const [status, setStatus] = useState("idle");
 
-    const container = document.getElementById("Subscribe");
-    container?.appendChild(script);
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (!email.trim()) return;
 
-    return () => script.remove();
-  }, []);
+    window.open(
+      "https://kishorkarthik.substack.com/subscribe",
+      "_blank",
+      "noopener,noreferrer"
+    );
+
+    setStatus("success");
+    setEmail("");
+  };
 
   return (
     <section id="Subscribe">
-      {/*<p className="page-description" style={{textAlign: "center"}}>
-       New posts straight to your inbox. 
-      </p>*/}
+      <form onSubmit={handleSubmit} className="subscribe-form">
+        <input
+          type="email"
+          name="email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          aria-label="Email ID | New posts straight to your inbox."
+          placeholder="Email ID | New posts straight to your inbox."
+          required
+          className="subscribe-input"
+        />
+        <button type="submit" className="subscribe-submit">
+          Subscribe
+        </button>
+      </form>
+
+      {status === "success" && (
+        <p className="subscribe-status">
+          Complete your subscription in the Substack tab that just opened.
+        </p>
+      )}
     </section>
   );
 }
