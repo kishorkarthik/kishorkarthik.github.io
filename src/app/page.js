@@ -22,12 +22,12 @@ export default function Home() {
 
   return (
     <>
-    {/*
+      {/*
       <div className="migration-bar" role="status">
         This site is currently under migration. Some content may be incomplete.
       </div>
       */}
-    
+
       <main id="top">
         <header>
 
@@ -114,28 +114,28 @@ export default function Home() {
 
         <section>
           <h2>Posts</h2>
-
-          {posts.map((post) => (
-            <article className="post" key={post.slug}>
-              <time className="post-date" dateTime={post.date}>
-                {formatDate(post.date)}
-              </time>
-              <div>
-                <Link
-                  href={`/posts/${post.slug}/`}
-                  className="post-title"
-                >
-                  {post.title}
-                </Link>
-                {post.description && (
-                  <p className="post-description">
-                    {post.description}
-                  </p>
-                )}
-              </div>
-            </article>
-          ))}
-
+          <div className="post-list">
+            {posts.map((post) => (
+              <article className="post" key={post.slug}>
+                <time className="post-date" dateTime={post.date}>
+                  {formatDate(post.date)}
+                </time>
+                <div>
+                  <Link
+                    href={`/posts/${post.slug}/`}
+                    className="post-title"
+                  >
+                    {post.title}
+                  </Link>
+                  {post.description && (
+                    <p className="post-description">
+                      {post.description}
+                    </p>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
           <Link className="section-link" href="/posts/">
             All posts →
           </Link>
@@ -165,7 +165,7 @@ export default function Home() {
           <a className="footer-playbook" href="/playbook">
             Playbook
           </a>
-          
+
           <span>
             {" "}
             <a
@@ -173,7 +173,7 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
             >
-             CC BY 4.0 · Code MIT
+              CC BY 4.0 · Code MIT
             </a>
           </span>
 
