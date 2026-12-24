@@ -524,3 +524,15 @@ a:focus-visible {
 .site-navigation a:hover {
   color: var(--accent);
 }
+
+.page-header,
+.about {
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
+.page-title {
+  width: min(100% - 40px, 660px);
+  font-size: 1.25rem;
+  font-weight: 600;
+}

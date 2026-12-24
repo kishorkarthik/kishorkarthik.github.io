@@ -28,44 +28,48 @@ export default function Home() {
         This site is currently under migration. Some content may be incomplete.
       </div>
       */}
-
-      <main id="top">
-        <header>
-
-          <h1>
-            Hi, I'm Kishor Karthik. I'm doing my BS in Data Science and Applications
-            at IIT Madras. Outside my coursework, I build what excites me and release
-            it all as open source. See{" "}
-            <a
-              href="https://github.com/kishorkarthik/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="about-link"
-            >
-              README.md
-            </a>{" "}
-            for more about my open-source work. I experiment with agentic workflows
-            and keep the reusable bits in{" "}
-            <a
-              href="https://github.com/kishorkarthik/agent-scripts"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="about-link"
-            >
-              agent-scripts
-            </a>
-            . I write regularly about what I'm learning and building and keep a list
-            of{" "}
-            <Link href="/bookshelf" className="about-link">
-              books
-            </Link>{" "}
-            that I think are worth reading.
-            <br />
-            <br />
-            Born in Keralam, raised in Tamil Nadu. Grew up with two native languages.
-            I do miss Keralam's rainy days, peaceful evenings, and watching aeroplanes
-            fly overhead as they approach for landing or climb after takeoff.
-          </h1>
+      <main id="about">
+        <header className="page-header">
+        <h1 className="page-title">Kishor Karthik</h1>
+      </header>
+        <section>
+          <div className="about">
+            <p>
+              Hi, I'm Kishor Karthik, a student in the BS in Data Science and Applications
+              program at IIT Madras. Outside coursework, I like to tinker with things that
+              catch my interest, and I open source them in case they're useful to someone
+              else. You can find more about that work in my{" "}
+              <a
+                href="https://github.com/kishorkarthik/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="about-link"
+              >
+                README.md
+              </a>
+              . I've also been experimenting with agentic workflows, and I keep the bits I
+              find reusable in{" "}
+              <a
+                href="https://github.com/kishorkarthik/agent-scripts"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="about-link"
+              >
+                agent-scripts
+              </a>
+              . I also write often, mostly to make sense of what I'm learning and making.
+              If you're looking for something to read, there's a small{" "}
+              <Link href="/bookshelf" className="about-link">
+                bookshelf
+              </Link>{" "}
+              of books I've appreciated.
+            </p>
+            <p>
+              Born in Kerala, raised in Tamil Nadu. So I grew up with two native languages. I do
+              miss Kerala's rainy days, peaceful evenings, and watching aeroplanes fly
+              overhead as they approach for landing or climb after takeoff.
+            </p>
+          </div>
 
           <div className="social-links">
             <a href="https://github.com/kishorkarthik" target="_blank" rel="noreferrer">
@@ -76,15 +80,19 @@ export default function Home() {
             >
               LinkedIn
             </a>
+             <a href="https://x.com/kish_orkarthik" target="_blank" rel="noreferrer">
+              X
+            </a>
+             <a href="https://discord.com/users/1584559792612188" target="_blank" rel="noreferrer">
+              Discord
+            </a>
             <a href="https://instagram.com/kish_orkarthik" target="_blank" rel="noreferrer">
               Instagram
             </a>
-            <a href="https://x.com/kish_orkarthik" target="_blank" rel="noreferrer">
-              X
-            </a>
-            <a href="mailto:kishorkarthikr@gmail.com">Email</a>
+           
+            <a href="mailto:kishorkarthikr@gmail.com">kishorkarthikr@gmail.com</a>
           </div>
-        </header>
+        </section>
 
         <section>
           <h2>Journey</h2>
