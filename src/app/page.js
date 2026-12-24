@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { getAllPosts } from "@/lib/post";
 import { projects } from "@/lib/projects";
+import ThemeToggle from "@/components/ThemeToggle";
 
 
 function formatDate(date) {
@@ -176,7 +177,7 @@ export default function Home() {
             </a>
           </span>
 
-          <a href="#top">Back to top ↑</a>
+          <ThemeToggle />
         </footer>
 
       </main>

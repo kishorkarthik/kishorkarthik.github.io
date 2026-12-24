@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import { books } from "../../lib/books";
+import ThemeToggle from "@/components/ThemeToggle";
 
 export default function Bookshelf() {
   return (
@@ -51,7 +52,7 @@ export default function Bookshelf() {
             </a>
           </span>
 
-          <a href="#top">Back to top ↑</a>
+          <ThemeToggle />
         </footer>
 
       </main>

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { getAllPosts } from "@/lib/post";
 import Subscribe from "@/components/subscribe";
+import ThemeToggle from "@/components/ThemeToggle";
 
 function formatDate(date) {
   const value = String(date);
@@ -78,7 +79,7 @@ export default function PostsPage() {
             </a>
           </span>
 
-          <a href="#top">Back to top ↑</a>
+          <ThemeToggle />
         </footer>
       </main>
     </>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug } from "@/lib/post";
 import Subscribe from "@/components/subscribe";
+import ThemeToggle from "@/components/ThemeToggle";
 
 export function generateStaticParams() {
   return getAllPosts().map((post) => ({
@@ -75,7 +76,7 @@ export default async function PostPage({ params }) {
             </a>
           </span>
 
-          <a href="#top">Back to top ↑</a>
+          <ThemeToggle />
         </footer>
       </main>
     </>

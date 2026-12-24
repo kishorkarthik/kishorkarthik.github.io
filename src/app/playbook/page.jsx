@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const principles = [
   {
@@ -73,7 +74,7 @@ export default function Playbook() {
             </a>
           </span>
 
-          <a href="#top">Back to top ↑</a>
+          <ThemeToggle />
         </footer>
       </main>
     </>

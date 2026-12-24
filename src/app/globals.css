@@ -2,10 +2,12 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css");
 @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap");
 
-:root {
+:root,
+
+[data-theme="dark"] {
   color-scheme: dark;
 
-  --background: #0f0f11;
+  --background: #0a0a0c;
   --surface: #16161a;
   --foreground: #c3c3c4;
   --bright: #f0f0f4;
@@ -13,6 +15,25 @@
   --accent: #3551f3;
   --border: #242428;
   --border-hover: #4c4c50;
+
+  --font-sans: "Pretendard Variable", Pretendard, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --background: #F5F2EE;
+  --surface: #EBE6E1;
+
+  --foreground: #191919;
+  --bright: #211D1A;
+  --muted: #5C554E;
+
+  --accent: #541c1c;
+
+  --border: #DED7D0;
+  --border-hover: #B8AFA8;
 
   --font-sans: "Pretendard Variable", Pretendard, sans-serif;
   --font-mono: "JetBrains Mono", monospace;
@@ -423,10 +444,7 @@ a:focus-visible {
 }
 
 .about-link {
-  color: var(--accent-color, #2563eb);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
+  color: var(--accent);
   transition: opacity 0.2s ease;
 }
 
@@ -458,7 +476,42 @@ a:focus-visible {
 }
 
 .subscribe-submit:hover {
+  color: #ffffff;
+  background: var(--accent);
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0;
+
+  color: var(--muted);
+  background: none;
+  border: none;
+
+  font: inherit;
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+
+  transition: color 150ms ease;
+}
+
+.theme-toggle svg {
+  display: block;
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-toggle:hover {
   color: var(--accent);
-  background: var(--background);
-  border: 1px solid var(--accent);
 }
