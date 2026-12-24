@@ -9,8 +9,8 @@
 
   --background: #0a0a0c;
   --surface: #16161a;
-  --foreground: #c3c3c4;
-  --bright:  #F5F2EE;
+  --foreground: #F5F2EE;
+  --bright: #f0f0f4;
   --muted: #959597;
   --accent: #3551f3;
   --border: #242428;
@@ -30,7 +30,7 @@
   --bright: #211D1A;
   --muted: #5C554E;
 
-  --accent: #541c1c;
+  --accent: #3d2222;
 
   --border: #DED7D0;
   --border-hover: #B8AFA8;
@@ -495,7 +495,7 @@ a:focus-visible {
 .theme-toggle svg {
   display: block;
   width: 14px;
-  height: 14px;
+  height: 12px;
   flex-shrink: 0;
 
   fill: none;
