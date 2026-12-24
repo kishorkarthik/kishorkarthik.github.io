@@ -36,9 +36,7 @@ export default function Home() {
           <div className="about">
             <p>
               Hi, I'm Kishor Karthik, a student in the BS in Data Science and Applications
-              program at IIT Madras. Outside coursework, I like to tinker with things that
-              catch my interest, and I open source them in case they're useful to someone
-              else. You can find more about that work in my{" "}
+              program at IIT Madras. Outside coursework, I like to build what excites me and release them all as open source. You can find more about that work in my{" "}
               <a
                 href="https://github.com/kishorkarthik/"
                 target="_blank"
@@ -65,7 +63,7 @@ export default function Home() {
               of books I've appreciated.
             </p>
             <p>
-              Born in Kerala, raised in Tamil Nadu. So I grew up with two native languages. I do
+              Born in Kerala, raised in Tamil Nadu. Grew up with two native languages. I do
               miss Kerala's rainy days, peaceful evenings, and watching aeroplanes fly
               overhead as they approach for landing or climb after takeoff.
             </p>
