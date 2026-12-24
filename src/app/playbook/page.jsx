@@ -64,13 +64,13 @@ export default function Playbook() {
           </a>
           
           <span>
-            © 2026 kishorkarthik ·{" "}
+            {" "}
             <a
               href="https://github.com/kishorkarthik/kishorkarthik.github.io/blob/main/LICENSE"
               target="_blank"
               rel="noopener noreferrer"
             >
-              MIT License
+             CC BY 4.0 · Code MIT
             </a>
           </span>
 
