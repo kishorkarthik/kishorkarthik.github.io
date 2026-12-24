@@ -1,8 +1,7 @@
 const links = [
-  { href: "/bookshelf/", label: "bookshelf" },
-  { href: "/playbook/", label: "playbook" },
-  { href: "https://github.com/kishorkarthik/notes", label: "notes" },
-  { href: "https://kishorkarthik.github.io/web/", label: "web" },
+  { href: "/bookshelf", label: "Bookshelf" },
+  { href: "/playbook", label: "Playbook" },
+  { href: "https://github.com/kishorkarthik/notes", label: "Notes" },
 ];
 
 export default function SiteNavigation() {
@@ -11,7 +10,7 @@ export default function SiteNavigation() {
       <nav>
         {links.map(({ href, label }) => (
           <a key={href} href={href}>
-            /{label}
+            {label}
           </a>
         ))}
       </nav>
