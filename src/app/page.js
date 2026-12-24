@@ -36,7 +36,7 @@ export default function Home() {
           <div className="about">
             <p>
               Hi, I'm Kishor Karthik, a student in the BS in Data Science and Applications
-              program at IIT Madras. Outside coursework, I like to build what excites me and release them all as open source. You can find more about that work in my{" "}
+              program at IIT Madras. Outside coursework, I like to build what excites me and release it all as open source. You can find more about that work in my{" "}
               <a
                 href="https://github.com/kishorkarthik/"
                 target="_blank"
