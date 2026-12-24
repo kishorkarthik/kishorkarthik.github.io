@@ -452,13 +452,6 @@ a:focus-visible {
   opacity: 0.7;
 }
 
-@media (max-width: 600px) {
-
-  .footer-playbook {
-    display: none;
-  }
-}
-
 .subscribe-submit {
   display: flex;
   padding: 12px 24px;
@@ -492,7 +485,7 @@ a:focus-visible {
   border: none;
 
   font: inherit;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1;
   cursor: pointer;
 
@@ -501,8 +494,8 @@ a:focus-visible {
 
 .theme-toggle svg {
   display: block;
-  width: 12px;
-  height: 12px;
+  width: 14px;
+  height: 14px;
   flex-shrink: 0;
 
   fill: none;
@@ -513,5 +506,21 @@ a:focus-visible {
 }
 
 .theme-toggle:hover {
+  color: var(--accent);
+}
+
+.site-navigation nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.site-navigation a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.site-navigation a:hover {
   color: var(--accent);
 }

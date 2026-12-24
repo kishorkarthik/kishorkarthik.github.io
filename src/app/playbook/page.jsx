@@ -59,10 +59,6 @@ export default function Playbook() {
         </section>
 
         <footer>
-          <a className="footer-playbook" href="/playbook">
-            Playbook
-          </a>
-          
           <span>
             {" "}
             <a

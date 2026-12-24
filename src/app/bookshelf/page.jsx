@@ -37,10 +37,6 @@ export default function Bookshelf() {
         </section>
 
         <footer>
-          <a className="footer-playbook" href="/playbook">
-            Playbook
-          </a>
-          
           <span>
             {" "}
             <a

@@ -61,10 +61,6 @@ export default async function PostPage({ params }) {
         <Subscribe />
 
         <footer>
-          <a className="footer-playbook" href="/playbook">
-            Playbook
-          </a>
-          
           <span>
             {" "}
             <a

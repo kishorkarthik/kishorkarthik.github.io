@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getAllPosts } from "@/lib/post";
 import { projects } from "@/lib/projects";
 import ThemeToggle from "@/components/ThemeToggle";
+import SiteNavigation from "@/components/SiteNavigation";
 
 
 function formatDate(date) {
@@ -161,11 +162,9 @@ export default function Home() {
           </Link>
         </section>
 
-        <footer>
-          <a className="footer-playbook" href="/playbook">
-            Playbook
-          </a>
+        <SiteNavigation />
 
+        <footer>
           <span>
             {" "}
             <a

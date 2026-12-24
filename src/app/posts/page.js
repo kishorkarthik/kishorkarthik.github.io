@@ -64,9 +64,6 @@ export default function PostsPage() {
         <Subscribe />
 
         <footer>
-          <a className="footer-playbook" href="/playbook">
-            Playbook
-          </a>
           
           <span>
             {" "}
