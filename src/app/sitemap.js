@@ -10,7 +10,7 @@ export default function sitemap() {
   }));
 
   const posts = getAllPosts().map((post) => ({
-    url: `${siteUrl}/posts/${post.slug}/`,
+    url: `${siteUrl}/posts/${post.slug}`,
   }));
 
   return [...pages, ...posts];
