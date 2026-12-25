@@ -3,6 +3,7 @@ import "./globals.css";
 import WebMCP from "../components/WebMCP";
 
 export const metadata = {
+  metadataBase: new URL("https://kishorkarthik.github.io"),
   title: "Kishor Karthik",
   description:
     "Personal site of Kishor Karthik — student at IIT Madras interested in software engineering and data science.",

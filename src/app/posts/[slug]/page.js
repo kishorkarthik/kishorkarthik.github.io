@@ -11,6 +11,16 @@ export function generateStaticParams() {
   }));
 }
 
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+
+  return {
+    alternates: {
+      canonical: `/posts/${slug}`,
+    },
+  };
+}
+
 function formatDate(date) {
   const value = String(date);
   const normalized = /^\d{4}-\d{2}$/.test(value)
