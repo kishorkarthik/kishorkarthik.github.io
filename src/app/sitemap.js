@@ -5,7 +5,7 @@ const siteUrl = "https://kishorkarthik.github.io";
 export const dynamic = "force-static";
 
 export default function sitemap() {
-  const pages = ["", "posts/", "bookshelf/", "playbook/"].map((path) => ({
+  const pages = ["", "posts", "bookshelf", "playbook"].map((path) => ({
     url: `${siteUrl}/${path}`,
   }));
 
