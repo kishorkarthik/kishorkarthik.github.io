@@ -1,6 +1,8 @@
 const links = [
   { href: "/bookshelf", label: "Bookshelf" },
   { href: "/playbook", label: "Playbook" },
+  { href: "https://kishorkarthik.github.io/web/", label: "Web" },
+  { href: "https://kishorkarthik.github.io/web/helios", label: "Helios" },
   { href: "https://github.com/kishorkarthik/notes", label: "Notes" },
 ];
 
