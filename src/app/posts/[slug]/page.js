@@ -6,7 +6,7 @@ import Subscribe from "@/components/subscribe";
 import ThemeToggle from "@/components/ThemeToggle";
 
 export function generateStaticParams() {
-  return getAllPosts().map((post) => ({
+  return getAllPosts({ includeUnlisted: true }).map((post) => ({
     slug: post.slug,
   }));
 }

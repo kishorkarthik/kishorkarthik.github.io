@@ -40,8 +40,12 @@ const posts = findMarkdownFiles(postsDirectory).map((filePath) => {
     tags: data.tags ?? [],
     content,
     url: `/posts/${data.slug}/`,
+    listed: data.listed !== false,
   };
-}).sort((a, b) => new Date(b.date) - new Date(a.date));
+})
+  .filter((post) => post.listed)
+  .map(({ listed, ...post }) => post)
+  .sort((a, b) => new Date(b.date) - new Date(a.date));
 
 fs.mkdirSync(outputDirectory, { recursive: true });
 

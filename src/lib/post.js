@@ -23,7 +23,7 @@ function findMarkdownFiles(directory) {
   });
 }
 
-export function getAllPosts() {
+export function getAllPosts({ includeUnlisted = false } = {}) {
   const files = findMarkdownFiles(postsDirectory);
 
   const posts = files.map((filePath) => {
@@ -42,17 +42,23 @@ export function getAllPosts() {
       date: data.date,
       description: data.description ?? "",
       tags: data.tags ?? [],
+      listed: data.listed !== false,
       content,
     };
   });
 
-  return posts.sort(
-    (a, b) => new Date(b.date) - new Date(a.date)
-  );
+  return posts
+    .filter((post) => includeUnlisted || post.listed)
+    .map(({ listed, ...post }) => post)
+    .sort(
+      (a, b) => new Date(b.date) - new Date(a.date)
+    );
 }
 
 export async function getPostBySlug(slug) {
-  const post = getAllPosts().find((item) => item.slug === slug);
+  const post = getAllPosts({ includeUnlisted: true }).find(
+    (item) => item.slug === slug
+  );
 
   if (!post) {
     return null;
