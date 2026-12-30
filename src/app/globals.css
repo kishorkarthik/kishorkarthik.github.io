@@ -393,6 +393,12 @@ a:focus-visible {
   margin-bottom: 24px;
 }
 
+.article-content hr {
+  margin: 40px 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+
 .article-content a {
   color: var(--accent);
   text-decoration: underline;
