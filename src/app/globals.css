@@ -157,17 +157,25 @@ p {
 .social-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 8px 10px;
   margin-top: 24px;
   font-size: 16px;
 }
 
 .social-links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
   color: var(--muted);
+  transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease;
 }
 
 .social-links a:hover {
-  color: var(--bright);
+  color: #ffffff;
+  border-color: var(--accent);
+  background-color: var(--accent);
 }
 
 .post,
@@ -308,7 +316,6 @@ a:focus-visible {
   border-color: var(--accent);
 }
 
-.social-links a:hover,
 .section-link:hover {
   color: var(--accent-hover);
 }
@@ -561,4 +568,10 @@ a:focus-visible {
   font-weight: 600;
   font-family: var(--font-sans);
   letter-spacing: -0.005 em;
+}
+
+.section-divider {
+  margin: 32px 0;
+  border: 0;
+  border-top: 1px solid var(--border);
 }
