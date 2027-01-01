@@ -134,6 +134,8 @@ h3 {
 
 p {
   margin-bottom: 18px;
+  color: var(--foreground);
+  font-size: 16px;
 }
 
 .muted {
@@ -203,7 +205,7 @@ p {
 
 .post-description {
   margin: 5px 0 0;
-  color: var(--muted);
+  color: var(--foreground);
   font-size: 16px;
   font-weight: 400;
   line-height: 1.6;
@@ -237,8 +239,8 @@ p {
 
 .project-card p {
   margin-bottom: 18px;
-  color: var(--muted);
-  font-size: 14px;
+  color: var(--foreground);
+  font-size: 16px;
   font-weight: 400;
   line-height: 1.6;
 }
@@ -374,7 +376,7 @@ a:focus-visible {
 
 .page-description {
   margin-top: 8px;
-  color: var(--muted);
+  color: var(--foreground);
   font-size: 16px;
 }
 
@@ -423,6 +425,7 @@ a:focus-visible {
 
 .article-content p {
   margin-bottom: 24px;
+  font-size: 16px;
 }
 
 .article-content hr {
@@ -727,8 +730,8 @@ a:focus-visible {
 
 .search-result-description {
   overflow: hidden;
-  color: var(--muted);
-  font-size: 14px;
+  color: var(--foreground);
+  font-size: 16px;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -744,7 +747,7 @@ a:focus-visible {
   margin: 0;
   padding: 28px 16px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 16px;
   text-align: center;
 }
 

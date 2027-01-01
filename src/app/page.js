@@ -98,7 +98,7 @@ export default function Home() {
               <div className="post-title">
                 BS in Data Science and Applications
               </div>
-              <p className="post-description">
+              <p className="post-subtitle">
                 {" "}
                 <a
                   href="https://www.iitm.ac.in/"
