@@ -154,10 +154,15 @@ export default function Home() {
                 className="project-card"
                 href={project.href}
                 key={project.name}
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <h3>{project.name}</h3>
+                <div className="project-card-header">
+                  <h3>{project.name}</h3>
+                  <span className="project-card-arrow" aria-hidden="true">↗</span>
+                </div>
                 <p>{project.description}</p>
-                <span>{project.stack}</span>
+                <span className="project-card-stack">{project.stack}</span>
               </Link>
             ))}
           </div>

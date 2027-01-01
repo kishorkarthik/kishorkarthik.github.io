@@ -218,16 +218,31 @@ p {
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   min-height: 150px;
   padding: 20px;
   border: 1px solid var(--border);
   border-radius: 7px;
   background: var(--background);
-  transition: border-color 160ms ease;
+  transition: border-color 160ms ease, background-color 160ms ease;
 }
 
 .project-card:hover {
-  border-color: var(--border-hover);
+  background: var(--surface);
+  color: var(--foreground);
+}
+
+[data-theme="light"] .project-card:hover {
+  background: #f3f4f6;
+  color: var(--muted);
+}
+
+.project-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .project-card h3 {
@@ -238,6 +253,7 @@ p {
 }
 
 .project-card p {
+  flex: 1;
   margin-bottom: 18px;
   color: var(--foreground);
   font-size: 16px;
@@ -245,7 +261,20 @@ p {
   line-height: 1.6;
 }
 
-.project-card span {
+.project-card-arrow {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.4;
+  transition: color 160ms ease;
+}
+
+.project-card:hover .project-card-arrow {
+  color: var(--foreground);
+}
+
+.project-card-stack {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
   color: var(--muted);
   font-family: var(--font-mono);
   font-size: 12px;
@@ -312,10 +341,6 @@ a:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
   border-radius: 2px;
-}
-
-.project-card:hover {
-  border-color: var(--accent);
 }
 
 .section-link:hover {
