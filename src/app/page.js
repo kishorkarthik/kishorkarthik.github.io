@@ -5,6 +5,7 @@ import { projects } from "@/lib/projects";
 import ThemeToggle from "@/components/ThemeToggle";
 import SiteNavigation from "@/components/SiteNavigation";
 import SocialLinks from "@/components/SocialLinks";
+import SearchPalette from "@/components/SearchPalette";
 
 
 function formatDate(date) {
@@ -20,7 +21,24 @@ function formatDate(date) {
 }
 
 export default function Home() {
-  const posts = getAllPosts().slice(0, 3);
+  const allPosts = getAllPosts();
+  const posts = allPosts.slice(0, 3);
+  const searchItems = [
+    ...allPosts.map((post) => ({
+      title: post.title,
+      description: post.description,
+      href: `/posts/${post.slug}/`,
+      type: "Post",
+      keywords: Array.isArray(post.tags) ? post.tags.join(" ") : post.tags ?? "",
+    })),
+    ...projects.map((project) => ({
+      title: project.name,
+      description: project.description,
+      href: project.href,
+      type: "Project",
+      keywords: project.stack,
+    })),
+  ];
 
   return (
     <>
@@ -30,8 +48,9 @@ export default function Home() {
       </div>
       */}
       <main id="about">
-        <header className="page-header">
+        <header className="page-header home-page-header">
         <h1 className="page-title">Kishor Karthik</h1>
+        <SearchPalette items={searchItems} />
         </header>
         <section>
           <div className="about">

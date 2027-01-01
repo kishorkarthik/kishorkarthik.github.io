@@ -24,7 +24,7 @@
   color-scheme: light;
 
   --background: #ffffff;
-  --surface: #f3f4f6;
+  --surface: #eef3ff;
 
   --foreground: #1f2328;
   --bright: #111111;
@@ -356,6 +356,17 @@ a:focus-visible {
   font-weight: 500;
 }
 
+.home-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.home-page-header .page-title {
+  margin-top: 0;
+}
+
 .back-link {
   color: var(--muted);
   font-size: 14px;
@@ -570,8 +581,195 @@ a:focus-visible {
   letter-spacing: -0.005 em;
 }
 
+.search-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--background);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 160ms ease, background-color 160ms ease;
+}
+
+.search-trigger svg,
+.search-input-row > svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+
+.search-trigger:hover {
+  background: var(--surface);
+  color: var(--foreground);
+}
+
+[data-theme="light"] .search-trigger:hover {
+  background: #f3f4f6;
+  color: var(--muted);
+}
+
+.search-trigger kbd,
+.search-close kbd {
+  padding: 1px 4px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.search-dialog {
+  position: fixed;
+  inset: 16px 0 auto;
+  width: min(720px, calc(100% - 32px));
+  max-width: none;
+  max-height: 76vh;
+  margin: 0 auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--background);
+  color: var(--foreground);
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.3);
+}
+
+.search-dialog::backdrop {
+  background: rgb(0 0 0 / 0.5);
+  backdrop-filter: blur(2px);
+}
+
+[data-theme="light"] .search-dialog::backdrop {
+  background: rgb(255 255 255 / 0.82);
+  backdrop-filter: blur(8px);
+}
+
+[data-theme="light"] .search-dialog {
+  box-shadow: 0 12px 40px rgb(17 24 39 / 0.1);
+}
+
+.search-input-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.search-input {
+  min-width: 0;
+  flex: 1;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--foreground);
+  font: inherit;
+  font-size: 16px;
+}
+
+.search-input::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+.search-close {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.search-results {
+  max-height: min(56vh, 420px);
+  overflow-y: auto;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+}
+
+.search-result-link {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  color: var(--foreground);
+}
+
+.search-result-link:hover,
+.search-result-link:focus-visible {
+  background: var(--surface);
+  color: var(--foreground);
+}
+
+.search-result-content {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+}
+
+.search-result-title {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.search-result-description {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 14px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.search-result-type {
+  padding-top: 2px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.search-empty {
+  margin: 0;
+  padding: 28px 16px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.search-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
+
 .section-divider {
   margin: 32px 0;
   border: 0;
   border-top: 1px solid var(--border);
+}
+
+@media (max-width: 520px) {
+  .home-page-header {
+    gap: 8px;
+  }
+
+  .search-trigger kbd {
+    display: none;
+  }
 }
