@@ -159,7 +159,9 @@ export default function Home() {
               >
                 <div className="project-card-header">
                   <h3>{project.name}</h3>
-                  <span className="project-card-arrow" aria-hidden="true">↗</span>
+                  <span className="project-card-arrow" aria-hidden="true">
+                    ↗
+                  </span>
                 </div>
                 <p>{project.description}</p>
                 <span className="project-card-stack">{project.stack}</span>

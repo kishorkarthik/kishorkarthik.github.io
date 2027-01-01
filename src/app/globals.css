@@ -281,6 +281,204 @@ p {
   font-weight: 400;
 }
 
+.project-list {
+  border-top: 1px solid var(--border);
+}
+
+.project-github-button {
+  border-color: var(--accent);
+  background-color: var(--accent);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  border: 1px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.project-github-button:hover {
+  color: #ffffff;
+}
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-filter-label {
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project-filter-dropdown {
+  margin-bottom: 20px;
+}
+
+.project-filter-trigger {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--background);
+  color: var(--muted);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  list-style: none;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.project-filter-trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.project-filter-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.project-filter-trigger::after {
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  margin-left: auto;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  content: "";
+  transform: rotate(45deg);
+  transition: transform 160ms ease;
+}
+
+.project-filter-dropdown[open] .project-filter-trigger::after {
+  transform: rotate(225deg);
+}
+
+.project-filter-trigger:hover {
+  background: var(--surface);
+  color: var(--foreground);
+}
+
+[data-theme="light"] .project-filter-trigger:hover {
+  background: #f3f4f6;
+  color: var(--muted);
+}
+
+.project-filter-count {
+  color: var(--foreground);
+  font-size: 12px;
+}
+
+.project-filter-menu {
+  width: min(420px, 100%);
+  margin-top: 8px;
+}
+
+.project-filter {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--background);
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.project-filter:hover,
+.project-filter[aria-pressed="true"],
+.project-filter.is-selected {
+  border-color: var(--accent);
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.project-filter-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.project-filter-input:focus-visible + span {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.project-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.8fr) minmax(0, 2fr);
+  gap: 8px 20px;
+  align-items: center;
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 160ms ease;
+}
+
+.project-row:hover {
+  background: var(--surface);
+  color: var(--foreground);
+}
+
+[data-theme="light"] .project-row:hover {
+  background: #f3f4f6;
+  color: var(--muted);
+}
+
+.project-row-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  color: var(--bright);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.project-row-arrow {
+  flex: 0 0 auto;
+  color: var(--muted);
+}
+
+.project-row:hover .project-row-arrow {
+  color: var(--foreground);
+}
+
+.project-row-details p {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.project-row-stack {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+}
+
 .section-link {
   display: inline-block;
   margin-top: 22px;
@@ -330,6 +528,15 @@ footer {
 
   .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .project-row-title {
+    justify-content: flex-start;
   }
 }
 
