@@ -31,12 +31,12 @@ export default function Home() {
       <main id="about">
         <header className="page-header">
         <h1 className="page-title">Kishor Karthik</h1>
-      </header>
+        </header>
         <section>
           <div className="about">
             <p>
-              Hi, I'm Kishor Karthik, a student in the BS in Data Science and Applications
-              program at IIT Madras. Outside coursework, I like to build what excites me and release it all as open source. You can find more about that work in my{" "}
+              I'm a student in the BS in Data Science and Applications
+              program at IIT Madras. Outside coursework, I like building small things that catch my interest, and I try to share them as open source. You can find some of that work in my{" "}
               <a
                 href="https://github.com/kishorkarthik/"
                 target="_blank"
@@ -60,11 +60,7 @@ export default function Home() {
               <Link href="/bookshelf" className="about-link">
                 bookshelf
               </Link>{" "}
-              of books I've appreciated.
-            </p>
-            <p>
-              Born in Kerala, raised in Tamil Nadu. Grew up with two native languages. I do
-              miss Kerala's rainy days, peaceful evenings, and watching aeroplanes fly
+              of books I've appreciated. I was born in Kerala, raised in Tamil Nadu, and grew up with two native languages. I still miss Kerala's rainy days and quiet evenings, and watching aeroplanes fly
               overhead as they approach for landing or climb after takeoff.
             </p>
           </div>
@@ -95,7 +91,7 @@ export default function Home() {
         <section>
           <h2>Journey</h2>
           <div className="journey-item">
-            <span className="post-date">2025 — Present</span>
+            <span className="post-date">2025 - Present</span>
             <div>
               <div className="post-title">
                 BS in Data Science and Applications
@@ -107,7 +103,7 @@ export default function Home() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Indian Institute of Technology Madras
+                  Indian Institute of Technology, Madras
                 </a>
               </p>
               <p className="post-description">
