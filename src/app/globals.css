@@ -28,7 +28,7 @@
 
   --foreground: #1f2328;
   --bright: #111111;
-  --muted: #4b5563;
+  --muted: #6b7280;
 
   --accent: #3551f3;
   --accent-hover: #0026ff;
@@ -205,7 +205,7 @@ p {
 
 .post-description {
   margin: 5px 0 0;
-  color: var(--foreground);
+  color: var(--muted);
   font-size: 16px;
   font-weight: 400;
   line-height: 1.6;
