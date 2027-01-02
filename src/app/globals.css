@@ -166,7 +166,7 @@ p {
 }
 
 .site-navigation-section {
-  padding-top: 32px;
+  padding-top: 12px;
 }
 
 .social-links a,
@@ -185,6 +185,35 @@ p {
   color: #ffffff;
   border-color: var(--accent);
   background-color: var(--accent);
+}
+
+.email-copy-notice {
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 20px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+  letter-spacing: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 520px) {
+  .email-copy-notice {
+    min-height: 40px;
+    padding: 8px 16px;
+    font-size: 15px;
+  }
 }
 
 .constellation a.resume-nav-link-hidden {

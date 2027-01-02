@@ -1,3 +1,5 @@
+import EmailLink from "@/components/EmailLink";
+
 export default function SocialLinks() {
   return (
     <nav className="social-links" aria-label="Social links">
@@ -28,7 +30,7 @@ export default function SocialLinks() {
       <a href="https://x.com/kish_orkarthik" target="_blank" rel="noreferrer">
         X
       </a>
-      <a href="mailto:kishorkarthikr@gmail.com">kishorkarthikr@gmail.com</a>
+      <EmailLink email="kishorkarthikr@gmail.com" />
     </nav>
   );
 }
