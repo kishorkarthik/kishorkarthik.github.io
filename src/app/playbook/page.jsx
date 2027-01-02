@@ -34,7 +34,7 @@ export default function Playbook() {
   return (
     <>
 
-      <main id="top">
+      <main id="top" className="compact-page">
         <header className="page-header">
           <Link href="/" className="back-link">
             ← Home

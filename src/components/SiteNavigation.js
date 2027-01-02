@@ -7,8 +7,8 @@ const links = [
 
 export default function SiteNavigation() {
   return (
-    <section aria-label="Explore">
-      <nav className="constellation">
+    <section className="site-navigation-section" aria-label="Explore">
+      <nav className="constellation site-navigation-links">
         {links.map(({ href, label }) => (
           <a key={href} href={href}>
             {label}
