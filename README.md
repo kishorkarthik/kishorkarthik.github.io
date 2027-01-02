@@ -44,6 +44,16 @@ After updating, commit the changed submodule reference in this repository.
 
 The site is deployed to GitHub Pages through GitHub Actions. The workflow builds the application and publishes the static output from `out/`.
 
+### Repositories
+
+The public repository catalogue is generated from GitHub's REST API and committed at `src/data/repositories.json`. Refresh it locally with:
+
+```bash
+npm run sync:repositories
+```
+
+GitHub Actions also synchronizes the catalogue daily. To run it manually, open **Actions → Synchronize GitHub repositories → Run workflow**. When the catalogue changes, the workflow commits it and triggers a Pages deployment.
+
 ### WebMCP
 
 This website exposes read-only tools through the [WebMCP API](https://developer.chrome.com/blog/webmcp-epp):

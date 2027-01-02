@@ -1,0 +1,189 @@
+[
+  {
+    "name": "kishorkarthik.github.io",
+    "description": "My personal website.",
+    "url": "https://github.com/kishorkarthik/kishorkarthik.github.io",
+    "language": "JavaScript",
+    "stars": 0,
+    "pushedAt": "2027-01-02T09:06:37Z",
+    "updatedAt": "2026-11-28T07:56:17Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "posts",
+    "description": "Technical and personal writing.",
+    "url": "https://github.com/kishorkarthik/posts",
+    "language": null,
+    "stars": 0,
+    "pushedAt": "2026-12-30T22:55:23Z",
+    "updatedAt": "2026-11-08T17:03:01Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "web",
+    "description": "Monorepo for my web development builds, full-stack experiments, and showcase at:",
+    "url": "https://github.com/kishorkarthik/web",
+    "language": "HTML",
+    "stars": 0,
+    "pushedAt": "2026-12-28T13:44:36Z",
+    "updatedAt": "2026-12-20T10:25:57Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "machine-setup",
+    "description": "Machine setup guides, configurations, dotfiles, and utility scripts.",
+    "url": "https://github.com/kishorkarthik/machine-setup",
+    "language": "Shell",
+    "stars": 0,
+    "pushedAt": "2026-12-28T12:45:42Z",
+    "updatedAt": "2026-11-27T09:28:19Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "notes",
+    "description": "Noting things worth revisiting.",
+    "url": "https://github.com/kishorkarthik/notes",
+    "language": null,
+    "stars": 0,
+    "pushedAt": "2026-12-27T15:35:08Z",
+    "updatedAt": "2026-12-20T14:27:23Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "leetcode-submissions",
+    "description": "My leetcode submissions.",
+    "url": "https://github.com/kishorkarthik/leetcode-submissions",
+    "language": "Python",
+    "stars": 0,
+    "pushedAt": "2026-12-26T05:58:46Z",
+    "updatedAt": "2026-12-26T05:58:49Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "kishorkarthik",
+    "description": null,
+    "url": "https://github.com/kishorkarthik/kishorkarthik",
+    "language": "Python",
+    "stars": 0,
+    "pushedAt": "2026-12-23T10:39:34Z",
+    "updatedAt": "2026-11-10T15:46:12Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "commit-assist",
+    "description": null,
+    "url": "https://github.com/kishorkarthik/commit-assist",
+    "language": "Python",
+    "stars": 0,
+    "pushedAt": "2026-12-23T06:19:39Z",
+    "updatedAt": "2026-12-20T15:52:09Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "agent-scripts",
+    "description": "Reusable scripts, skills and workflows for Karthik's local workspace.",
+    "url": "https://github.com/kishorkarthik/agent-scripts",
+    "language": "Python",
+    "stars": 0,
+    "pushedAt": "2026-12-15T11:56:38Z",
+    "updatedAt": "2026-12-15T12:56:41Z",
+    "topics": [
+      "agents"
+    ],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "nex",
+    "description": "Fast, local-first ranked search and link indexing built on Python stdlib + SQLite FTS5.",
+    "url": "https://github.com/kishorkarthik/nex",
+    "language": "Python",
+    "stars": 0,
+    "pushedAt": "2026-12-12T07:55:57Z",
+    "updatedAt": "2026-12-02T17:23:31Z",
+    "topics": [
+      "cli",
+      "index",
+      "ranking",
+      "search"
+    ],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "timewatcher",
+    "description": "Keep your hands on the keyboard—log your active work hours via the CLI.",
+    "url": "https://github.com/kishorkarthik/timewatcher",
+    "language": "Python",
+    "stars": 0,
+    "pushedAt": "2026-10-08T10:12:28Z",
+    "updatedAt": "2026-10-04T11:30:25Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "rxflow",
+    "description": "Agentic prescription-intake workflow for pharmacies",
+    "url": "https://github.com/kishorkarthik/rxflow",
+    "language": "Python",
+    "stars": 0,
+    "pushedAt": "2026-10-07T11:01:42Z",
+    "updatedAt": "2026-11-26T15:55:40Z",
+    "topics": [],
+    "archived": true,
+    "fork": false
+  },
+  {
+    "name": "neetcode-submissions",
+    "description": "My NeetCode.io problem submissions",
+    "url": "https://github.com/kishorkarthik/neetcode-submissions",
+    "language": "Python",
+    "stars": 0,
+    "pushedAt": "2026-10-03T17:04:32Z",
+    "updatedAt": "2026-10-03T17:04:35Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "iitm-ds-open-notes",
+    "description": "Open-source study notes for the IIT Madras BS in Data Science and Applications.",
+    "url": "https://github.com/kishorkarthik/iitm-ds-open-notes",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushedAt": "2026-09-11T18:06:20Z",
+    "updatedAt": "2026-09-11T18:06:25Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  },
+  {
+    "name": "MudRox",
+    "description": "A long-term passion project to build the most satisfying buggy to drive.",
+    "url": "https://github.com/kishorkarthik/MudRox",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushedAt": "2026-08-29T16:48:57Z",
+    "updatedAt": "2026-08-22T16:44:43Z",
+    "topics": [],
+    "archived": false,
+    "fork": false
+  }
+]

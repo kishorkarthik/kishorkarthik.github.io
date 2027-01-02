@@ -168,8 +168,8 @@ export default function Home() {
               </Link>
             ))}
           </div>
-          <Link className="section-link" href="/projects/">
-            All projects →
+          <Link className="section-link" href="/repositories">
+            All repositories ↗
           </Link>
         </section>
 

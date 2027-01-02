@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "generate:posts": "node src/scripts/generate-posts.mjs",
+    "sync:repositories": "node src/scripts/sync-repositories.mjs",
     "build": "npm run generate:posts && next build",
     "start": "next start",
     "lint": "eslint"
