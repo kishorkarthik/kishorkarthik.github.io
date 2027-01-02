@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { getAllPosts } from "@/lib/post";
 import { projects } from "@/lib/projects";
+import { repositories } from "@/lib/repositories";
 import ThemeToggle from "@/components/ThemeToggle";
 import SiteNavigation from "@/components/SiteNavigation";
 import SocialLinks from "@/components/SocialLinks";
@@ -37,6 +38,23 @@ export default function Home() {
       href: project.href,
       type: "Project",
       keywords: project.stack,
+    })),
+    ...repositories.map((repository) => ({
+      title: repository.name ?? "Unnamed repository",
+      description: repository.description ?? "",
+      href: repository.url ?? "/repositories",
+      type: "Repository",
+      keywords: [
+        repository.language,
+        ...(repository.topics ?? []),
+        repository.archived ? "archived" : "",
+        repository.fork ? "fork" : "",
+        repository.stars,
+      ]
+        .filter(
+          (value) => value !== null && value !== undefined && value !== "",
+        )
+        .join(" "),
     })),
   ];
 

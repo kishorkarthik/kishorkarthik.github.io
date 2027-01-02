@@ -81,7 +81,7 @@ export default function SearchPalette({ items }) {
       <button
         type="button"
         className="search-trigger"
-        aria-label="Search posts and projects"
+        aria-label="Search site content"
         aria-haspopup="dialog"
         aria-expanded={isOpen}
         aria-controls="site-search-dialog"
@@ -107,7 +107,7 @@ export default function SearchPalette({ items }) {
         id="site-search-dialog"
         ref={dialogRef}
         className="search-dialog"
-        aria-label="Search posts and projects"
+        aria-label="Search posts, projects, and repositories"
         onClose={closeSearch}
         onClick={(event) => {
           if (event.target === event.currentTarget) {
@@ -135,8 +135,8 @@ export default function SearchPalette({ items }) {
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               onKeyDown={handleInputKeyDown}
-              placeholder="Search posts and projects..."
-              aria-label="Search posts and projects"
+              placeholder="Search posts, projects, and repositories..."
+              aria-label="Search posts, projects, and repositories"
               autoComplete="off"
             />
             <button
@@ -177,8 +177,8 @@ export default function SearchPalette({ items }) {
           ) : (
             <p className="search-empty">
               {normalizedQuery
-                ? "No posts or projects found."
-                : "Start typing to search posts and projects."}
+                ? "No posts, projects, or repositories found."
+                : "Start typing to search posts, projects, and repositories."}
             </p>
           )}
 

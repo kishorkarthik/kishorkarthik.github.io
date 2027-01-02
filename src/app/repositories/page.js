@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ThemeToggle from "@/components/ThemeToggle";
-import RepositoryList from "@/components/RepositoryList";
+import RepositorySearch from "@/components/RepositorySearch";
 import { repositories } from "@/lib/repositories";
 
 export const metadata = {
@@ -46,7 +46,7 @@ export default function RepositoriesPage() {
       </header>
 
       <section>
-        <RepositoryList repositories={repositories} />
+        <RepositorySearch repositories={repositories} />
       </section>
 
       <footer>
