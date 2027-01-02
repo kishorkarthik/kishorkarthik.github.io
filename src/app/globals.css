@@ -169,10 +169,6 @@ p {
   padding-top: 32px;
 }
 
-.site-navigation-links {
-  margin-top: 0;
-}
-
 .social-links a,
 .constellation a {
   display: inline-flex;
@@ -189,6 +185,10 @@ p {
   color: #ffffff;
   border-color: var(--accent);
   background-color: var(--accent);
+}
+
+.constellation a.resume-nav-link-hidden {
+  display: none;
 }
 
 .post,
@@ -905,20 +905,6 @@ a:focus-visible {
 @media (max-width: 520px) {
   .home-page-header {
     gap: 8px;
-  }
-
-  .site-navigation-links {
-    flex-wrap: nowrap;
-    gap: 4px;
-  }
-
-  .site-navigation-links a {
-    min-width: 0;
-    flex: 1 1 0;
-    justify-content: center;
-    padding-inline: 3px;
-    font-size: 12px;
-    white-space: nowrap;
   }
 
   .search-trigger kbd {

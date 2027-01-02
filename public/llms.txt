@@ -1,0 +1,28 @@
+# Kishor Karthik
+
+> Personal site of Kishor Karthik, a student in the BS in Data Science and Applications program at IIT Madras.
+
+This site shares technical and personal writing, public GitHub repositories, a bookshelf, and engineering principles.
+
+## Pages
+
+- [Home](https://kishorkarthik.github.io/): Personal introduction, journey, recent posts, and selected projects.
+- [Posts](https://kishorkarthik.github.io/posts/): Technical and personal writing.
+- [Repositories](https://kishorkarthik.github.io/repositories): Public GitHub repositories with descriptions, languages, stars, topics, update dates, and archive or fork status.
+- [Bookshelf](https://kishorkarthik.github.io/bookshelf): Books worth revisiting.
+- [Playbook](https://kishorkarthik.github.io/playbook): Engineering principles that shape how I approach building things.
+
+## Data
+
+- [Posts catalogue](https://kishorkarthik.github.io/webmcp/posts.json): Structured post data, including content and metadata.
+- [Sitemap](https://kishorkarthik.github.io/sitemap.xml): Site pages and posts.
+- [GitHub profile](https://github.com/kishorkarthik): Public repositories and profile information.
+
+## Social links
+
+- [GitHub](https://github.com/kishorkarthik)
+- [LinkedIn](https://in.linkedin.com/in/kishor-karthik-ramalingam)
+- [Instagram](https://instagram.com/kish_orkarthik)
+- [Discord](https://discord.com/users/1584559792612188)
+- [X](https://x.com/kish_orkarthik)
+- [Email](mailto:kishorkarthikr@gmail.com)

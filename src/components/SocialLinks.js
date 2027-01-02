@@ -11,8 +11,12 @@ export default function SocialLinks() {
       >
         LinkedIn
       </a>
-      <a href="https://x.com/kish_orkarthik" target="_blank" rel="noreferrer">
-        X
+      <a
+        href="https://instagram.com/kish_orkarthik"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Instagram
       </a>
       <a
         href="https://discord.com/users/1584559792612188"
@@ -21,12 +25,8 @@ export default function SocialLinks() {
       >
         Discord
       </a>
-      <a
-        href="https://instagram.com/kish_orkarthik"
-        target="_blank"
-        rel="noreferrer"
-      >
-        Instagram
+      <a href="https://x.com/kish_orkarthik" target="_blank" rel="noreferrer">
+        X
       </a>
       <a href="mailto:kishorkarthikr@gmail.com">kishorkarthikr@gmail.com</a>
     </nav>
