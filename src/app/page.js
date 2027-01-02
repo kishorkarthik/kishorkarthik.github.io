@@ -45,6 +45,7 @@ export default function Home() {
       href: repository.url ?? "/repositories",
       type: "Repository",
       keywords: [
+        repository.homepage,
         repository.language,
         ...(repository.topics ?? []),
         repository.archived ? "archived" : "",

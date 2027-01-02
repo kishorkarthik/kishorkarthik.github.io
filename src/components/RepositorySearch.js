@@ -7,6 +7,7 @@ function getRepositorySearchText(repository) {
   return [
     repository.name,
     repository.description,
+    repository.homepage,
     repository.language,
     ...(repository.topics ?? []),
     repository.archived ? "archived" : "",

@@ -12,6 +12,24 @@ function getNextPage(linkHeader) {
   return nextLink?.[1] ?? null;
 }
 
+function normalizeHomepage(homepage) {
+  if (typeof homepage !== "string" || !homepage.trim()) return null;
+
+  const value = homepage.trim();
+  const candidate = /^[a-z][a-z\d+.-]*:/i.test(value)
+    ? value
+    : `https://${value}`;
+
+  try {
+    const url = new URL(candidate);
+    return url.protocol === "http:" || url.protocol === "https:"
+      ? url.href
+      : null;
+  } catch {
+    return null;
+  }
+}
+
 function normalizeRepository(repository) {
   return {
     name: typeof repository.name === "string" ? repository.name : null,
@@ -20,6 +38,7 @@ function normalizeRepository(repository) {
         ? repository.description
         : null,
     url: typeof repository.html_url === "string" ? repository.html_url : null,
+    homepage: normalizeHomepage(repository.homepage),
     language:
       typeof repository.language === "string" ? repository.language : null,
     stars: Number.isInteger(repository.stargazers_count)

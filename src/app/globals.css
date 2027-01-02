@@ -406,6 +406,28 @@ p {
   line-height: 1.5;
 }
 
+.repository-website {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  margin-top: 5px;
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.repository-website svg {
+  flex: 0 0 auto;
+  width: 14px;
+  height: 14px;
+}
+
+.repository-website span {
+  overflow-wrap: anywhere;
+}
+
 .repository-row-meta {
   display: flex;
   flex-wrap: wrap;
