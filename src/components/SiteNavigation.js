@@ -1,14 +1,14 @@
 const links = [
-  { href: "/bookshelf", label: "Bookshelf" },
+  { href: "/llms.txt", label: "llms.txt" },
+  { href: "/bookshelf", label: "BookShelf" },
   { href: "/playbook", label: "Playbook" },
-  { href: "https://kishorkarthik.github.io/web/", label: "Web" },
-  { href: "https://github.com/kishorkarthik/notes", label: "Notes" },
+  { href: "/resume", label: "Resume" },
 ];
 
 export default function SiteNavigation() {
   return (
-    <section className="site-navigation" aria-label="Explore">
-      <nav>
+    <section aria-label="Explore">
+      <nav className="constellation">
         {links.map(({ href, label }) => (
           <a key={href} href={href}>
             {label}

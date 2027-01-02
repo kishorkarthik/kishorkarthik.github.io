@@ -156,15 +156,17 @@ p {
   line-height: 1.5;
 }
 
-.social-links {
+.social-links,
+.constellation {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 10px;
   margin-top: 24px;
-  font-size: 16px;
+  font-size: 14px;
 }
 
-.social-links a {
+.social-links a,
+.constellation a {
   display: inline-flex;
   align-items: center;
   padding: 6px 10px;
@@ -174,7 +176,8 @@ p {
   transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease;
 }
 
-.social-links a:hover {
+.social-links a:hover,
+.constellation a:hover {
   color: #ffffff;
   border-color: var(--accent);
   background-color: var(--accent);
@@ -680,22 +683,6 @@ a:focus-visible {
 
 .theme-toggle:hover {
   color: var(--accent);
-}
-
-.site-navigation nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 16px;
-}
-
-.site-navigation a {
-  color: var(--muted);
-  text-decoration: none;
-  transition: color 150ms ease;
-}
-
-.site-navigation a:hover {
-  color: var(--accent-hover);
 }
 
 .page-header,

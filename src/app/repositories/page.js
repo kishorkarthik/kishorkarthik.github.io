@@ -20,7 +20,7 @@ export default function RepositoriesPage() {
         <p className="page-description">
           Public repositories from GitHub.
         </p>
-        <div className="social-links">
+        <div className="constellation">
           <a
             href="https://github.com/kishorkarthik/"
             target="_blank"
